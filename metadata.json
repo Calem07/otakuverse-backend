@@ -1,0 +1,6 @@
+{
+  "name": "OtakuVerse",
+  "description": "A premium, sleek, and responsive dark-themed anime streaming application with real-time searches, multi-episode streams, and a beautiful cinematic player layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
